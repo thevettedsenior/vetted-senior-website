@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 
 import { subscribe } from "@/lib/api/subscribe.functions";
 
@@ -29,6 +29,7 @@ export function SignupForm({
   successMessage: string;
   compact?: boolean;
 }) {
+  const fieldId = useId();
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -81,21 +82,39 @@ export function SignupForm({
       <div
         className={compact ? "flex flex-col gap-2.5" : "flex flex-col gap-3"}
       >
-        <input
-          type="text"
-          name="name"
-          autoComplete="given-name"
-          placeholder="First name (optional)"
-          className={inputClass}
-        />
-        <input
-          type="email"
-          name="email"
-          required
-          autoComplete="email"
-          placeholder="Email address"
-          className={inputClass}
-        />
+        <div>
+          <label
+            htmlFor={`${fieldId}-name`}
+            className="mb-1 block text-sm font-medium text-foreground"
+          >
+            First name (optional)
+          </label>
+          <input
+            id={`${fieldId}-name`}
+            type="text"
+            name="name"
+            autoComplete="given-name"
+            placeholder="First name (optional)"
+            className={inputClass}
+          />
+        </div>
+        <div>
+          <label
+            htmlFor={`${fieldId}-email`}
+            className="mb-1 block text-sm font-medium text-foreground"
+          >
+            Email address
+          </label>
+          <input
+            id={`${fieldId}-email`}
+            type="email"
+            name="email"
+            required
+            autoComplete="email"
+            placeholder="Email address"
+            className={inputClass}
+          />
+        </div>
         <input type="hidden" name="intent" value={intent} />
         <div className="hidden" aria-hidden="true">
           <label>
