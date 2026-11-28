@@ -356,10 +356,18 @@ export const MOBILITY_EQUIPMENT_ARTICLES: ArticleContentMap = {
         <>
           <ul className="list-disc space-y-2 pl-6">
             <li>
-              <strong>The federal Home Accessibility Tax Credit:</strong> 15
-              percent back on up to $20,000 of eligible renovation per year,
-              claimable alongside the medical expense credit for the same work
-              in many cases.
+              <strong>The federal Home Accessibility Tax Credit:</strong> a
+              non-refundable credit on up to $20,000 in qualifying accessibility
+              renovations per year. The base federal credit rate is 14 percent
+              for 2026. From January 1, 2026, the same expense cannot be claimed
+              under both this credit and the federal Medical Expense Tax Credit.
+              See{" "}
+              <a href="https://www.parl.ca/DocumentViewer/en/45-1/bill/C-15/royal-assent">
+                Bill C-15, section 42
+              </a>{" "}and the{" "}
+              <a href="https://www.canada.ca/en/department-finance/services/publications/report-impact-reducing-lowest-marginal-personal-income-tax-rate-non-refundable-tax-credits.html">
+                federal credit rate guidance
+              </a>.
             </li>
             <li>
               <strong>The Ontario Seniors Care at Home Tax Credit</strong> and

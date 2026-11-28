@@ -71,8 +71,18 @@ export const LEGAL_FINANCIAL_ARTICLES: ArticleContentMap = {
               caregiving children never claim it.
             </li>
             <li>
-              <strong>The Home Accessibility Tax Credit:</strong> 15 percent of
-              up to $20,000 a year in safety renovations.
+              <strong>The Home Accessibility Tax Credit:</strong> a
+              non-refundable credit on up to $20,000 per year in qualifying
+              accessibility renovations. The base federal credit rate is 14
+              percent for 2026. From January 1, 2026, the same expense cannot be
+              claimed under both this credit and the federal Medical Expense
+              Tax Credit. See{" "}
+              <a href="https://www.parl.ca/DocumentViewer/en/45-1/bill/C-15/royal-assent">
+                Bill C-15, section 42
+              </a>{" "}and the{" "}
+              <a href="https://www.canada.ca/en/department-finance/services/publications/report-impact-reducing-lowest-marginal-personal-income-tax-rate-non-refundable-tax-credits.html">
+                federal credit rate guidance
+              </a>.
             </li>
             <li>
               <strong>Provincial credits stack on top.</strong> Ontario's

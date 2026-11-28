@@ -177,13 +177,20 @@ const FALL_MODULE = (
           on the ON479 form with the tax return. Keep every receipt.
         </li>
         <li>
-          <strong>Federal Home Accessibility Tax Credit:</strong> 15 percent of
-          up to $20,000 per year in eligible renovation expenses (up to $3,000
-          back) for making a home safer or more accessible for someone 65 or
-          older or eligible for the Disability Tax Credit. This stacks with the
-          Ontario credit and, in many cases, the same expense can also qualify
-          as a medical expense. A grab bar in Ontario can effectively be
-          triple-supported. Almost nobody claims all of it.
+          <strong>Federal Home Accessibility Tax Credit:</strong> a non-refundable
+          credit for up to $20,000 per year in qualifying renovations that make
+          a home safer or more accessible for someone 65 or older or eligible
+          for the Disability Tax Credit. The base federal credit rate is 14
+          percent for 2026. From January 1, 2026, the same expense cannot be
+          claimed under both this credit and the federal Medical Expense Tax
+          Credit. Keep invoices and ask your tax preparer which credit is
+          appropriate. See the{" "}
+          <a href="https://www.parl.ca/DocumentViewer/en/45-1/bill/C-15/royal-assent">
+            enacted change in Bill C-15, section 42
+          </a>{" "}and the{" "}
+          <a href="https://www.canada.ca/en/department-finance/services/publications/report-impact-reducing-lowest-marginal-personal-income-tax-rate-non-refundable-tax-credits.html">
+            federal credit rate guidance
+          </a>.
         </li>
         <li>
           <strong>If your parent is a veteran:</strong> the Veterans
